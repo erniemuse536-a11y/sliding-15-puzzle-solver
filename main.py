@@ -23,6 +23,7 @@ def heuristic(board):
             for j in range(i+1, len(tiles)):
                 if COL[tiles[i]-1] > COL[tiles[j]-1]:
                     h += 2
+    # linear conflicts: columns
     for c in range(4):
         tiles = [board[r*4+c] for r in range(4) if board[r*4+c] and COL[board[r*4+c]-1] == c]
         for i in range(len(tiles)):
